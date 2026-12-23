@@ -16,7 +16,10 @@
 4. **激活与使用**：
    - 打开同文输入法，点击 **“部署”**
    - 点击键盘样式，切换主题 ***aminoac***，点击配色，选择喜欢的配色
-   
+5. **字体安装**:
+  - 将 `aminosi_flags.ttf` 复制到手机同文目录的 `rime/fonts/aminosi_flags.ttf`。
+  - 将更新后的 `ami.trime.yaml` 和 `rime.lua` 同步到手机 `rime/` 目录。
+  - 在 Trime 中点击重新部署，输入 `amflag` 或 `guoqi` 即可在候选栏看到彩色阿米诺斯国旗
 ## 安装说明(ios系统/cang)
 1.**安装内核**：
 
