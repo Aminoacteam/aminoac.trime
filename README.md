@@ -53,16 +53,3 @@
    - [官方文档](https://ihsiao.com/apps/hamster/docs/guides/file_manager/)
    - [参考文档1](https://blog.fernvenue.com/zh/archives/configure-hamster-and-rime-on-ios/)
 2. **下载配置**：在本项目 [Releases](https://github.com/CL-matt/aminaoc.trime/releases) 下载 `aminoac.cang.ice.v1.3.0.zip`（或旧版 `aminoac.cang.ice.v1.2.1.zip`），iOS 仓输入法只需导入其中的 `rime_ice.custom.yaml`、`rime.lua` 与字体 `aminosi_flags.ttf`；`ami.trime.yaml` 仅供安卓 Trime 使用。
-
-## v1.3.0 更新日志
-
-完整设计与 Trime v3.3.9 源码核验记录见 [v1.3.0-keyboard-redesign.md](v1.3.0-keyboard-redesign.md)。
-
-- 新增顶部常驻工具栏：`⊞ 更多工具`、`☺ emoji`、`⌨ 切换键盘`、`✂ 粘贴板`、`繁/简`（纯文字，自动适配配色）、`‹I› 编辑`、`⌄ 收起`
-- 重写 26 键主布局对齐常用深灰风格，长按 `中/英` 弹出系统输入法/语言选择，长按空格跳转语音输入法
-- 新增 `bopomofo` 大千注音键盘、`keyboard_picker` 切换面板、`editor` 编辑键盘及 `liquid_keyboard` 表情/符号面板
-- 修复 `阿米诺斯语` / `default` 别名缺少 `ascii_mode: 0` 的导入警告，`number` / `symbols` 空格键由 `⎵` 改为 `空格`
-- 移除 `steam` 配色，新增 `google`、`google_dark`、`google_plus` 三套谷歌配色
-- 将主题、`liquid_keyboard` 及全部 6 个键盘的作者字段更新为 `Clmatt`
-- 同步提供雾凇拼音适配包 `aminoac.cang.ice.v1.3.0.zip`（适配 `traditionalization` 与 `rime_ice` 切换）
-- 已在 [trime-web](https://trime-web.outerstudio.com/tool/) 完成预览与校验：**0 报错、0 警告**（注：`trime-web` 不支持 `liquid_keyboard` 且不加载本地主题资源，请勿直接用其导出文件覆盖本地 `ami.trime.yaml`）
