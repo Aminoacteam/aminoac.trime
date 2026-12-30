@@ -4,3 +4,6 @@ patch:
   "schema/schema_id": 阿米诺斯语
   engine/filters/+:
     - lua_filter@conlang_filter
+  key_binder/bindings/+:
+    - { when: always, accept: Control+Shift+F8, select: luna_pinyin }
+    - { when: always, accept: Control+Shift+F9, select: bopomofo }
